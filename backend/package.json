@@ -1,0 +1,24 @@
+{
+  "name": "cricket-predictor-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Advanced Cricket Predictor - AI-powered cricket match predictions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node seed-database.js",
+    "seed-players": "node seed-players.js",
+    "seed-all": "node seed-database.js && node seed-players.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["cricket", "prediction", "api", "express", "sqlite"],
+  "author": "Cricket Predictor Team",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "sqlite3": "^5.1.7"
+  }
+}
